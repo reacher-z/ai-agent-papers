@@ -74,6 +74,7 @@
 * ⚖️ [Feb 2026] **"Benchmark Test-Time Scaling of General LLM Agents"** [[paper](https://arxiv.org/abs/2602.18998)]
 * ⚖️ [Mar 2026] **"$OneMillion-Bench: How Far are Language Agents from Human Experts?"** [[paper](https://arxiv.org/abs/2603.07980)]
 * [Mar 2026] **"How are AI agents used? Evidence from 177,000 MCP tools"** [[paper](https://arxiv.org/abs/2603.23802)]
+* ⚖️ [Apr 2026] **"ClawBench: Can AI Agents Complete Everyday Online Tasks?"** [[paper](https://arxiv.org/abs/2604.08523)]
 * ⚖️ [Apr 2026] **"AlphaEval: Evaluating Agents in Production"** [[paper](https://arxiv.org/abs/2604.12162)]
 * ⚖️ [Apr 2026] **"LiveClawBench: Benchmarking LLM Agents on Complex, Real-World Assistant Tasks"** [[paper](https://arxiv.org/abs/2604.13072)]
 * [Apr 2026] **"ClawGym: A Scalable Framework for Building Effective Claw Agents"** [[paper](https://arxiv.org/abs/2604.26904)]
