@@ -92,3 +92,4 @@
 * ⚖️ [Jun 2026] **"AgentBeats: Agentifying Agent Assessment for Openness, Standardization, and Reproducibility"** [[paper](https://arxiv.org/abs/2606.13608)]
 * ⚖️ [Jun 2026] **"CoffeeBench: Benchmarking Long-Horizon LLM Agents in Heterogeneous Multi-Agent Economies"** [[paper](https://arxiv.org/abs/2606.16613)]
 * [Jun 2026] **"The Capability Frontier: Benchmarks Miss 82% of Model Performance"** [[paper](https://arxiv.org/abs/2606.26836)]
+* ⚖️ [Apr 2026] **"ClawBench: A Benchmark for Computer-Using AI Agents"** [[paper](https://arxiv.org/abs/2604.08523)] [[project](https://github.com/reacher-z/ClawBench)]
